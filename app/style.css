@@ -12,3 +12,5 @@
 .account-panel{max-width:850px;margin:auto}.account-panel form{display:grid;gap:16px;max-width:420px}.account-panel label{display:grid;gap:6px}.account-panel input{width:100%}.account-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}button:disabled{opacity:.45;cursor:not-allowed}.account-panel article{align-items:center;flex-wrap:wrap}
 
 .favorite-button{font-size:14px;border:1px solid #666;border-radius:24px;padding:8px 14px;margin:6px 0 12px}.favorite-button[aria-pressed=true]{background:#fff;color:#000}
+
+.diwan-films-coming{text-align:center;max-width:760px;margin:0 auto;padding:70px 20px 90px}.diwan-films-coming svg{display:block;margin:32px auto 16px;max-width:100%;color:#bbb}.diwan-films-coming h1{font:clamp(42px,8vw,76px) Georgia,serif;margin:12px 0}.diwan-films-coming h2{font-size:26px;margin:8px 0}.diwan-films-coming h3{font:30px Georgia,serif;margin:25px 0}.diwan-films-coming p{max-width:570px;margin:16px auto;color:#bbb;line-height:1.7}.diwan-films-rule{height:1px;background:#444;margin:28px auto;max-width:460px}.diwan-films-coming small{color:#aaa;letter-spacing:1px}

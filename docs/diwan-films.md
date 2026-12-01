@@ -1,0 +1,2 @@
+# Diwan Films — launch scope
+Coming Soon only. Prioritize rarely accessible Arabic-language films, especially verified public-domain works. Before streaming, verify copyright status by territory, underlying music and screenplay rights, source copy/restoration rights, subtitle creation and distribution rights, and hosting permissions. Keep a rights register with evidence. Do not infer public domain from age or lack of availability. Future playback requires server-side authentication and territory/rights enforcement; no video URLs or pricing are published now.
