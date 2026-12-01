@@ -1,0 +1,2 @@
+# Catalogue research queue
+The CSV contains preliminary candidates from the 1930s through the 2020s, not verified records. Verify titles, years, primary spoken language, country/co-productions, format, credits and sources before publication. The 1920s are not represented because silent films do not meet the primarily spoken Arabic criterion. Do not infer public domain or streaming availability. No ratings or awards invented. Statistics use only published database records. Current Supabase client query pagination must be implemented before catalogue exceeds API row limits.
