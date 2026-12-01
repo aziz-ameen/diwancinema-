@@ -1,0 +1,3 @@
+# Cinema exhibition history research
+
+Research the earliest documented permanent public cinema in each of the 22 Arab countries, distinguishing first screenings, temporary venues, permanent theatres, sound cinemas and commercial reopenings. Record dates, city, venue, primary or institutional sources, conflicting claims and confidence. Add supported milestones to the chronological Accomplishments timeline. Do not infer a national first from the oldest surviving venue. Verify exact Google Maps place links and operating status separately; search links are not verified pins. Seasonal screenings and chain names should not receive a single permanent venue pin without evidence.
