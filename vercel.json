@@ -1,0 +1,7 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "diwan-v3": false
+    }
+  }
+}
