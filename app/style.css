@@ -4,3 +4,5 @@
 .people-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}.person-card{border:1px solid #444;padding:22px;display:block}.person-card small{color:#aaa}.person-card p{color:#ddd}
 
 .person-card h3{font-size:17px;margin:22px 0 6px}.person-card p{margin:6px 0 12px}.people-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+
+.achievement-year{font:clamp(24px,4vw,42px) Georgia,serif;min-width:85px;color:#bbb}.achievement-result{display:inline-block;border:1px solid #666;padding:3px 9px;font-size:12px}.achievement .details small{color:#aaa}.achievement-list{border-top:1px solid #555}.achievement{padding:28px 0}@media(max-width:600px){.achievement-year{min-width:60px}}
